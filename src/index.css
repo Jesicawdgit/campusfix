@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme {
+  --color-light-primary: #1B365D;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #E8EEF5;
+  --color-light-on-primary-container: #1B365D;
+  --color-light-secondary: #C25900;
+  --color-light-on-secondary: #080808;
+  --color-light-secondary-container: #FFF0E5;
+  --color-light-on-secondary-container: #4F2500;
+  --color-light-success: #15803D;
+  --color-light-on-success: #FFFFFF;
+  --color-light-success-container: #DCFCE7;
+  --color-light-on-success-container: #052E16;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FEE2E2;
+  --color-light-on-error-container: #450A0A;
+  --color-light-surface: #F8FAFC;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F1F5F9;
+  --color-light-surface-container: #E2E8F0;
+  --color-light-surface-container-high: #CBD5E1;
+  --color-light-on-surface: #0F172A;
+  --color-light-on-surface-variant: #475569;
+  --color-light-outline: #64748B;
+  --color-light-outline-variant: #CBD5E1;
+
+  --font-display: "Alata", sans-serif;
+  --font-headline: "Alata", sans-serif;
+  --font-title: "Instrument Sans", sans-serif;
+  --font-body: "Instrument Sans", sans-serif;
+  --font-label: "Instrument Sans", sans-serif;
+  --font-mono: "Source Code Pro", monospace;
+
+  --radius-sm: 6px;
+  --radius-DEFAULT: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
